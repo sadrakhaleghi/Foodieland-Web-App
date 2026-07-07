@@ -1,0 +1,512 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+@font-face {
+    font-family: 'Inter-light';
+    src: url(../assets/fonts/Inter_18pt-Regular.ttf);
+}
+@font-face {
+    font-family: 'Inter-semibold';
+    src: url(../assets/fonts/Inter_18pt-SemiBold.ttf);
+}
+@font-face {
+    font-family:'Lobster' ;
+    src: url(../assets/fonts/Lobster_1.3.otf);
+}
+button:hover{
+    cursor: pointer;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    padding : 40px 80px;
+    justify-content: space-between;
+    align-items:center;
+    border-bottom:  1px solid rgb(0, 0, 0 , 0.1);
+    
+}
+.navigation{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 60px;
+}
+.navigation a{
+    color: black;
+    font-family: 'Inter-semibold';
+    text-decoration: none;
+}
+.header-section > p{
+    display: inline-flex;
+    font-family: 'Lobster';
+    font-weight: 400;
+    font-size: 24px;
+}
+.header-section > p:nth-child(2n){
+    color: orange;
+}
+.header-section p span {
+    color: orange;
+}
+.header-section-icons ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 40px;
+}
+
+.title-search{
+    font-family: "Inter-semibold";
+    font-size: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+.title-search >p{
+    font-family: "Inter-light";
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.6);
+    margin-top: 24px;
+    margin-bottom: 80px;
+}
+.title-search > form{
+    display: flex;
+    flex-direction: row;
+    height: 80px;
+    width: 700px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 24px;
+    align-items: center;
+    justify-content: space-between;
+}
+.title-search input{
+    font-size: 14px;
+    font-family: "Inter-light";
+    width: 220px;
+    margin: 32px 300px 32px 32px;
+    border: none;
+}
+.title-search input:focus{
+    outline: none;
+}
+.title-search input::placeholder{
+    font-family: "Inter-light";
+    font-size: 14px;
+
+}
+.title-search button{
+    font-family: "Inter-semibold";
+    font-size: 14px;
+    height: 60px;
+    width: 160px;
+    border-radius: 16px;
+    background-color: black;
+    margin-right: 10px;
+    color: white;
+}
+.title-search button:hover{
+    cursor: pointer;
+}
+body > div{
+    display: flex;
+    flex-direction: row;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 80px;
+    gap: 40px;
+}
+.Recipe-list{
+    width: 840px;
+
+}
+.Recipe-list > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    list-style: none;
+}
+.Recipe-list-item{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+.Recipe-list-item:hover{
+    cursor: pointer;
+}
+.Recipe-list-item h2{
+    font-family: "Inter-semibold";
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+.Recipe-list-item >div > p{
+    font-family: "Inter-light";
+    font-size: 16px;
+    margin-bottom: 32px;
+    color: rgba(0, 0, 0, 0.6);
+}
+.teacher-and-time {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 56px;
+}
+.teacher-and-time > div{
+    font-family: "Inter-semibold";
+    font-size: 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding-right: 24px;
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+.teacher-and-time > p{
+    font-family: "Inter-semibold";
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+    margin-left: 24px;
+}
+.page-numbers{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 160px;
+}
+.page-numbers ol{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 16px;
+}
+.page-numbers-item{
+    font-family: "Inter-semibold";
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 64px;
+    width: 64px;
+    background-color: white;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.page-numbers-item button{
+    flex:1;
+    font-family: inherit;
+    font-size: inherit;
+    background-color: inherit;
+    color: inherit;
+    border: none;
+}
+.blackType{
+    background-color: black;
+    color: white;
+}
+.whiteType{
+    background-color: white;
+    color: black;
+}
+
+.rightSideAds{
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter-semibold";
+    font-size: 20px;
+}
+.rightSideAds > h2{
+    font-size: 32px;
+    margin-bottom: 32px;
+}
+.rightSideAds > ul{
+    list-style: none;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+.rightSideAds-listItem{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 24px;
+}
+.rightSideAds-listItem:hover{
+    cursor: pointer;
+}
+.rightSideAds-listItem > div{
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-left: 24px;
+}
+.rightSideAds-listItem > div > p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+
+.comment{
+    width: 1280px;
+    height: 442px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 60px;
+    background-color: rgba(231, 249, 253, 1);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 160px;
+}
+.comment > h2{
+    margin-top: 80px;
+    margin-bottom: 24px;
+    font-family: "Inter-semibold";
+    font-size: 48px;
+}
+.comment > p{
+    font-family: "Inter-light";
+    font-size: 16px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.6);
+    margin-bottom: 64px;
+}
+.comment > form{
+    height: 80px;
+    width: 480px;
+    border-radius: 24px;
+    background-color: rgba(255, 255, 255, 1);
+    align-items: center;
+}
+.comment button{
+    height: 60px;
+    width: 160px;
+    background-color: black;
+    border-radius: 16px;
+}
+.comment button p{
+    font-family: "Inter-semibold";
+    font-size: 14px;
+    color: white;
+}
+.comment input{
+    margin: 31px 115px 32px 32px;
+    border: none;
+}
+.comment input:focus{
+    outline: none;
+}
+.comment input::placeholder{
+    font-family: "Inter-light";
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.4);
+}
+.comment img{
+    z-index: 10;
+}
+.comment img:nth-child(4){
+    position: relative;
+    left: 465px;
+    bottom: 144px;
+    border-bottom-right-radius: 60px;
+}
+.comment img:nth-child(5){
+    position: relative;
+    right: 450px;
+    bottom: 520px;
+    border-bottom-left-radius: 60px;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 48px;
+}
+footer div{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 48px;
+    justify-content: space-between;
+}
+footer div section section p{
+    font-family: 'Lobster';
+    font-weight: 400;
+    font-size: 24px;
+}
+footer div section section p:last-child{
+    color: orange;
+}
+footer div section section{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 16px;
+}
+footer div > section >  p{
+    font-family: "Inter-light";
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.6);
+
+}
+footer .navigation ul{
+    list-style: none;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap:61px
+}
+footer hr{
+    color: rgba(0, 0, 0, 0.1);
+    margin-bottom: 48px;
+}
+footer section:last-child{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+footer section:last-child section:first-child{
+    font-family: "Inter-light";
+    font-size: 18px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+}
+footer section:last-child section:first-child p:last-child{
+    margin-left: 5px;
+    color: orange;
+}
+
+footer section:last-child section:last-child{
+    margin-left:0px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+.hidden{
+    display: none;
+}
+
+
+
+.hamburger-menu {
+    display: none; 
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger-menu .bar {
+    width: 25px;
+    height: 3px;
+    background-color: black;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+@media screen and (max-width: 768px) {
+    
+    header { padding: 20px 15px !important; position: relative; }
+    
+    .hamburger-menu { 
+        display: flex !important; 
+        margin-left: auto; 
+    }
+    
+    .header-section-icons { 
+        display: none !important; 
+    }
+
+    .header-section nav {
+        display: none; 
+        position: absolute; 
+        top: 80px; 
+        left: 0; 
+        width: 100%;
+        background-color: white; 
+        flex-direction: column;
+        align-items: center; 
+        padding: 20px 0; 
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+        z-index: 1000;
+    }
+
+    .header-section nav.active { 
+        display: flex !important; 
+        justify-content: center;
+    }
+
+    .navigation { 
+        flex-direction: column !important; 
+        gap: 20px !important; 
+        align-items: center;
+    }
+
+    .title-search { margin: 40px 15px !important; text-align: center; }
+    .title-search > form { 
+        width: 100% !important; height: auto !important; 
+        flex-direction: column !important; padding: 15px !important; 
+        box-sizing: border-box;
+    }
+    .title-search input { 
+        width: 100% !important; margin: 0 !important; 
+        text-align: center; box-sizing: border-box; 
+    }
+    .title-search button { 
+        width: 100% !important; margin: 15px 0 0 0 !important; 
+    }
+
+    body > div { flex-direction: column !important; margin: 20px 15px !important; gap: 40px !important; }
+    .Recipe-list { width: 100% !important; }
+    .Recipe-list-item { flex-direction: column !important; text-align: center; align-items: center; }
+    .Recipe-list-item img { width: 100% !important; height: auto !important; border-radius: 20px; }
+    .teacher-and-time { justify-content: center !important; }
+
+    .rightSideAds { width: 100% !important; }
+    .rightSideAds-listItem { flex-direction: column !important; text-align: center; align-items: center; }
+    .rightSideAds img { max-width: 100% !important; height: auto !important; }
+
+    .page-numbers { margin-bottom: 60px !important; padding: 0 15px; }
+    .page-numbers ol { 
+        flex-wrap: wrap !important; 
+        justify-content: center !important; 
+        gap: 10px !important;
+    }
+
+    .comment { 
+        width: calc(100% - 30px) !important; 
+        height: auto !important; 
+        margin: 60px 15px !important; 
+        padding: 40px 20px !important; 
+        box-sizing: border-box; 
+        border-radius: 30px; 
+    }
+    .comment > h2 { font-size: 28px !important; text-align: center; margin-top: 0 !important; }
+    .comment > p { margin-bottom: 30px !important; }
+    .comment > form { 
+        width: 100% !important; flex-direction: column !important; 
+        height: auto !important; background: transparent !important; 
+        gap: 15px !important; 
+    }
+    .comment input { 
+        width: 100% !important; margin: 0 !important; 
+        border-radius: 16px !important; text-align: center; 
+        box-sizing: border-box; 
+    }
+    .comment button { width: 100% !important; margin: 0 !important; }
+    .comment img { display: none !important; }
+
+    footer { margin: 40px 15px !important; }
+    footer div, footer > section:last-child { flex-direction: column !important; align-items: center; text-align: center; gap: 20px; }
+    footer .navigation ul { flex-direction: column !important; gap: 15px !important; padding: 0; }
+    footer > section:last-child { flex-direction: column-reverse !important; gap: 15px !important; }
+    footer > section:last-child section { flex-direction: column; gap: 15px; margin: 0 !important; }
+}
+
